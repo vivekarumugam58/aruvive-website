@@ -1,31 +1,16 @@
-ARUVIVE FULL WEBSITE PACKAGE
+ARUVIVE OFFICIAL WEBSITE — UPDATED PACKAGE
 
-Pages included:
-- index.html — Home
-- shop.html — all 13 known product names with individual Amazon-link placeholders
-- collections.html — editorial collection groupings
-- our-story.html
-- why-aruvive.html
-- faq.html
-- contact.html
-- privacy.html — draft requiring review
-- terms.html — draft requiring review
-- assets/ — place approved logo and product images here
+This package contains the website pages and the supplied ARUVIVE logo, 13 supplied product images, and brand/storefront image assets.
 
-Brand direction:
-- ARUVIVE
-- Tagline: Make Every Moment Special.
-- Premium luxury-minimal aesthetic
-- Ivory #F4F0E8, charcoal #252720, muted gold #AA9067, white #FFFDF9
-- Marketplace focus: Amazon USA
+PUBLISH / UPDATE ON GITHUB PAGES
+1. Extract this ZIP.
+2. Open https://github.com/vivekarumugam58/aruvive-website
+3. Open the repository and choose Add file > Upload files.
+4. Upload ALL files and folders from inside this extracted folder (including the assets folder). Do not upload only the ZIP.
+5. Commit changes to the main branch. GitHub Pages should redeploy automatically.
 
-MUST COMPLETE BEFORE PUBLIC LAUNCH:
-1. Replace every ADD_AMAZON_PRODUCT_URL_XX placeholder in shop.html with the exact live Amazon USA URL for that product.
-2. Replace the general support email placeholder with a monitored business email.
-3. Replace the designed text-based image placeholders with the original ARUVIVE logo and approved product photography.
-4. Confirm the 13 product names, descriptions and category groupings against the live catalogue.
-5. Review Privacy Notice and Website Terms for the actual services and applicable legal requirements.
-6. Check every link, mobile layout, spelling and image rights.
-
-IMPORTANT:
-This is a static multi-page website package, not a Google Sites project and not yet hosted or published. Google Sites can embed HTML/CSS/JavaScript, but it does not convert this folder into native editable Google Sites pages. You can recreate the pages in Google Sites or host these static files on a static hosting service. For Google Sites, use Insert > Embed > Embed code for code sections, or recreate using native text/image/layout blocks. Official Google Sites help: https://support.google.com/sites/answer/90569
+IMPORTANT
+- Product images are the supplied product images and are mapped to the 13 product names in the existing catalogue.
+- The uploaded Big & Little Spoon PDF confirms a white satin pillow cover, 28 x 18.5 inches (71 x 47 cm), 86 g, side opening, no zipper. The website can show these details on a dedicated product page after final product listing confirmation.
+- Amazon product URLs remain placeholders until the verified live URLs are provided. Replace ADD_AMAZON_PRODUCT_URL_01 through _13 in shop.html with the correct Amazon listing URLs.
+- Review privacy.html and terms.html before treating them as legal policies.
