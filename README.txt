@@ -14,3 +14,7 @@ IMPORTANT
 - The uploaded Big & Little Spoon PDF confirms a white satin pillow cover, 28 x 18.5 inches (71 x 47 cm), 86 g, side opening, no zipper. The website can show these details on a dedicated product page after final product listing confirmation.
 - Amazon product URLs remain placeholders until the verified live URLs are provided. Replace ADD_AMAZON_PRODUCT_URL_01 through _13 in shop.html with the correct Amazon listing URLs.
 - Review privacy.html and terms.html before treating them as legal policies.
+
+
+IMAGE PATH FIX
+All supplied logo, banner, lifestyle and product image files are copied into the assets/ folder to match the paths used by the HTML pages. Upload the contents of this package to the repository root. Do not upload the outer folder itself.
