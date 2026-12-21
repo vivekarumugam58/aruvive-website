@@ -17,4 +17,4 @@ IMPORTANT
 
 
 IMAGE PATH FIX
-All supplied logo, banner, lifestyle and product image files are copied into the assets/ folder to match the paths used by the HTML pages. Upload the contents of this package to the repository root. Do not upload the outer folder itself.
+All supplied logo, banner, lifestyle and product image files are copied into the  folder to match the paths used by the HTML pages. Upload the contents of this package to the repository root. Do not upload the outer folder itself.
